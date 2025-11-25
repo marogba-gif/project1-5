@@ -1,0 +1,69 @@
+
+/* Custom Bootstrap override + layout styling */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 1rem 1.5rem;
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+/* HERO SECTION */
+.hero {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #6f42c1, #9e77ff);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* CARDS */
+.card {
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: #bbb;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+footer a {
+    color: #ddd;
+}
+
+footer a:hover {
+    color: white;
+}
+
